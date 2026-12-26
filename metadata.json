@@ -1,0 +1,6 @@
+{
+  "name": "Prism Break",
+  "description": "A tactile slingshot ricochet arcade game with prism combos, angled bank shots, and glowing particle effects.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
